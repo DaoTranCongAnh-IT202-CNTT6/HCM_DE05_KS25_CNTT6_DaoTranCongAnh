@@ -91,11 +91,5 @@ SELECT *
 FROM matchs
 WHERE Matchs_id = 'MS_007';
 
-SELECT Player_nickname, Player_position
-FROM Player 
-WHERE Team_id IN(
-	SELECT Team_id
-    FROM team
-    WHERE Team_area = 'Vietnam'
-);
+
 	
