@@ -91,5 +91,5 @@ SELECT *
 FROM matchs
 WHERE Matchs_id = 'MS_007';
 
-
+SELECT p.Player_nickname, p.Player_position FROM Player p, Team t WHERE p.team_id = t.team_id AND t.Team_area = 'Vietnam';
 	
